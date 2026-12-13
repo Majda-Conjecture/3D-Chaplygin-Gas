@@ -1,0 +1,6 @@
+import ChaplyginBlowup.ActualQuantitativeOnPositiveHistory
+import ChaplyginBlowup.LockedTheorem11Conclusions
+
+example : ChaplyginBlowup.Theorem11 := ChaplyginBlowup.theorem11_on_actual_positive_history
+#check ChaplyginBlowup.theorem11_on_actual_positive_history
+#print axioms ChaplyginBlowup.theorem11_on_actual_positive_history
