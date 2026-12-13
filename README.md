@@ -1,6 +1,15 @@
 # A counterexample to the 3D Majda conjecture
 
-**Gao Mu, Lu Yu, Tao Fei, and Yin Huicheng**
+**Gao Mu**<sup>1</sup>, **Lu Yu**<sup>2</sup>, **Tao Fei**<sup>3</sup>, and **Yin Huicheng**<sup>4,∗</sup>
+
+| Affiliation | Email |
+| --- | --- |
+| <sup>1</sup> School of Mathematics, Nanjing University, Nanjing 210009, China | <876117149@qq.com><br><mu_gao@smail.nju.edu.cn> |
+| <sup>2</sup> School of Mathematics and Statistics, Shandong University of Technology, Zibo 255049, China | <luyumath@163.com> |
+| <sup>3</sup> School of Science, Nanjing University of Posts and Telecommunications, Nanjing 210023, China | <feitao@njupt.edu.cn> |
+| <sup>4</sup> School of Mathematical Sciences and IMS, Nanjing Normal University, Nanjing 210023, China | <huicheng@nju.edu.cn><br><05407@njnu.edu.cn> |
+
+<sup>∗</sup> Yin Huicheng is the corresponding author.
 
 > **Working draft.** We have completed a first round of manual revisions to the manuscript. The current draft presents the construction and the estimates in sufficient detail for readers to check the proof step by step. Our own line-by-line verification of the written proof is still in progress.
 
