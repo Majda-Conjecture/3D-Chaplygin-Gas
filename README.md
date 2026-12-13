@@ -17,17 +17,17 @@
 
 In his 1984 monograph *Compressible Fluid Flow and Systems of Conservation Laws in Several Space Variables* (p. 89), A. Majda conjectured that a totally linearly degenerate nonlinear symmetric hyperbolic system in $d$ space dimensions typically admits global smooth solutions for initial data in $H^s(\mathbb{R}^d)$ with $s>d/2+1$, unless the solution itself blows up in finite time. In particular, this conjecture rules out shock formation from smooth initial data.
 
-For positive density, the three-dimensional isentropic Euler equations for a Chaplygin gas with pressure law $p(\rho)=p_0-\rho^{-1}$ form a totally linearly degenerate system. For every $s>5/2$, $\eta>0$, and $0<\varepsilon\le 1$, we construct smooth initial data with nonzero vorticity such that $(v_{\mathrm{ini}},\rho_{\mathrm{ini}}-1)$ is compactly supported and
+For positive density, the three-dimensional isentropic Euler equations for a Chaplygin gas with pressure law $p(\rho)=p_0-\rho^{-1}$ form a totally linearly degenerate system. For every $s>5/2$, $\eta>0$, and $0 < \varepsilon\le 1$, we construct smooth initial data with nonzero vorticity such that $(v_{\mathrm{ini}},\rho_{\mathrm{ini}}-1)$ is compactly supported and
 
 ```math
 \|v_{\mathrm{ini}}\|_{H^s(\mathbb{R}^3)}
-+\|\rho_{\mathrm{ini}}-1\|_{H^s(\mathbb{R}^3)}<\varepsilon.
++\|\rho_{\mathrm{ini}}-1\|_{H^s(\mathbb{R}^3)} < \varepsilon.
 ```
 
 The corresponding classical solution develops a singularity at the origin in finite time, with
 
 ```math
-0<T_{\max}\le C_{s,\eta}\varepsilon^{-1-\eta},\qquad
+0 < T_{\max}\le C_{s,\eta}\varepsilon^{-1-\eta},\qquad
 \limsup_{t\uparrow T_{\max}}|\mathrm{curl}\,v(t,0)|=\infty.
 ```
 
@@ -64,7 +64,7 @@ Here $x\in\mathbb{R}^3$, $v$ is the velocity, $\rho>0$ is the density, and $p(\r
 \inf_{x\in\mathbb{R}^3}\rho_{\mathrm{ini}}(x)>0,\qquad
 \mathrm{curl}\,v_{\mathrm{ini}}\not\equiv 0,\\
 \|v_{\mathrm{ini}}\|_{H^s(\mathbb{R}^3)}
-+\|\rho_{\mathrm{ini}}-1\|_{H^s(\mathbb{R}^3)}<\varepsilon.
++\|\rho_{\mathrm{ini}}-1\|_{H^s(\mathbb{R}^3)} < \varepsilon.
 \end{gathered}
 ```
 
@@ -76,7 +76,7 @@ For these data, the Cauchy problem admits a classical solution $(v,\rho)$ such t
 
 This solution has the following properties.
 
-**(i) Lifespan.** The maximal time of smooth existence satisfies $0<T_{\max}<\infty$. If $0<\varepsilon\le 1$, then
+**(i) Lifespan.** The maximal time of smooth existence satisfies $0 < T_{\max} < \infty$. If $0 < \varepsilon\le 1$, then
 
 ```math
 T_{\max}\le C_{s,\eta}\varepsilon^{-1-\eta},
