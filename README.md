@@ -115,6 +115,6 @@ The Lean 4 source files and instructions for reproducing the formal verification
 
 ## Declaration on the use of artificial intelligence
 
-We made extensive use of GPT-6.0 Astra (OpenAI) in Chat mode to develop the mathematical arguments and derive the estimates. We subsequently used GPT-6.2 Sol and GPT-6.2 Astra (OpenAI) to revise the mathematical arguments, refine the exposition, and construct the formal proofs in Lean 4.
+We made use of GPT-6.0 Astra (OpenAI) in Chat mode to develop the mathematical arguments and derive the estimates. We subsequently used GPT-6.1 Sol, GPT-6.2 Sol, GPT-6.0 Astra and GPT-6.2 Astra (OpenAI) to revise the mathematical arguments, refine the exposition, and construct the formal proofs in Lean 4.
 
 The authors take responsibility for the contents of the manuscript. We welcome comments on the proof and on the correspondence between the mathematical and formal statements.
