@@ -19,7 +19,7 @@ The corresponding classical solution develops a singularity at the origin in fin
 
 ```math
 0<T_{\max}\le C_{s,\eta}\varepsilon^{-1-\eta},\qquad
-\limsup_{t\uparrow T_{\max}}|\operatorname{curl}v(t,0)|=\infty.
+\limsup_{t\uparrow T_{\max}}|\mathrm{curl}\,v(t,0)|=\infty.
 ```
 
 The velocity and density nevertheless extend continuously to $T_{\max}$ in the uniform norm and satisfy
@@ -39,7 +39,7 @@ Consider the Cauchy problem for the three-dimensional isentropic Euler equations
 
 ```math
 \begin{cases}
-\partial_t\rho+\operatorname{div}(\rho v)=0,\\
+\partial_t\rho+\mathrm{div}(\rho v)=0,\\
 \partial_t v+v\cdot\nabla v+\dfrac{1}{\rho}\nabla p(\rho)=0,\\
 (v,\rho)|_{t=0}=(v_{\mathrm{ini}},\rho_{\mathrm{ini}}).
 \end{cases}
@@ -53,7 +53,7 @@ Here $x\in\mathbb{R}^3$, $v$ is the velocity, $\rho>0$ is the density, and $p(\r
 \begin{gathered}
 (v_{\mathrm{ini}},\rho_{\mathrm{ini}}-1)\in C_c^\infty(\mathbb{R}^3;\mathbb{R}^4),\\
 \inf_{x\in\mathbb{R}^3}\rho_{\mathrm{ini}}(x)>0,\qquad
-\operatorname{curl}v_{\mathrm{ini}}\not\equiv 0,\\
+\mathrm{curl}\,v_{\mathrm{ini}}\not\equiv 0,\\
 \|v_{\mathrm{ini}}\|_{H^s(\mathbb{R}^3)}
 +\|\rho_{\mathrm{ini}}-1\|_{H^s(\mathbb{R}^3)}<\varepsilon.
 \end{gathered}
@@ -62,10 +62,7 @@ Here $x\in\mathbb{R}^3$, $v$ is the velocity, $\rho>0$ is the density, and $p(\r
 For these data, the Cauchy problem admits a classical solution $(v,\rho)$ such that
 
 ```math
-\begin{aligned}
-(v,\rho-1)\in {}& C([0,T_{\max});H^s(\mathbb{R}^3;\mathbb{R}^4))\\
-&{}\cap C^1([0,T_{\max});H^{s-1}(\mathbb{R}^3;\mathbb{R}^4)).
-\end{aligned}
+(v,\rho-1)\in C([0,T_{\max});H^s(\mathbb{R}^3;\mathbb{R}^4))\cap C^1([0,T_{\max});H^{s-1}(\mathbb{R}^3;\mathbb{R}^4)).
 ```
 
 This solution has the following properties.
@@ -98,7 +95,7 @@ Moreover,
 
 ```math
 \begin{gathered}
-\limsup_{t\uparrow T_{\max}}|\operatorname{curl}v(t,0)|=\infty,\\
+\limsup_{t\uparrow T_{\max}}|\mathrm{curl}\,v(t,0)|=\infty,\\
 \limsup_{t\uparrow T_{\max}}\|\nabla v(t)\|_{L^\infty(\mathbb{R}^3)}=\infty.
 \end{gathered}
 ```
