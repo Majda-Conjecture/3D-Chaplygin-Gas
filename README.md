@@ -11,7 +11,7 @@
 
 <sup>∗</sup> Yin Huicheng is the corresponding author.
 
-> **Working draft.** We have completed a first round of manual revisions to the manuscript. The current draft presents the construction and the estimates in sufficient detail for readers to check the proof step by step. We will soon post the official preprint on arXiv.
+> **Working draft.** We have completed a first round of manual revisions to the manuscript. The current draft presents the construction and the estimates in sufficient detail for readers to check the proof step by step. The paper will be posted on arXiv shortly.
 
 ## Abstract
 
