@@ -1,4 +1,4 @@
-# A counterexample to the 3D Majda conjecture
+# A counterexample to 3D Majda conjecture
 
 **Gao Mu**<sup>1</sup>, **Lu Yu**<sup>2</sup>, **Tao Fei**<sup>3</sup>, and **Yin Huicheng**<sup>4,∗</sup>
 
