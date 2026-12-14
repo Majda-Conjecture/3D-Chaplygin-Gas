@@ -111,7 +111,7 @@ Moreover,
 
 ## Lean formalization
 
-The Lean 4 source files and instructions for reproducing the formal verification will be made available in this repository. We will identify the precise results covered by the formalization and their counterparts in the manuscript.
+The Lean 4 source files and instructions for reproducing the formal verification are available in this repository. We will identify the precise results covered by the formalization and their counterparts in the manuscript.
 
 ## Declaration on the use of artificial intelligence
 
